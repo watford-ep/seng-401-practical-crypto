@@ -26,7 +26,7 @@ This repository contains companion code and examples for the SENG 401 "Practical
 
 3. Node/Express app (requires Node.js & npm): from `nodejs-express/` run `npm install` then `node index.js` (or `node app.js`) — see `nodejs-express/EXAMPLES.md` for example requests.
 
-# #Contributing
+# Contributing
 
 If you want to add more examples or improve explanations, please submit a PR. Small, focused examples with clear README updates are easiest to review.
 
